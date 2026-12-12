@@ -125,15 +125,70 @@
   <div class="container-fluid px-0">
     <div class="row justify-content-center">
       <div class="col-lg-10">
+        
+      <section id="linkedin-video" class="section">
 
-        <h2 class="text-center mb-4">Featured Publication</h2>
+          <div class="container">
 
-        <iframe
-          src="https://addverb.ai/blog/mobile-manipulator-from-namtech-new-addverb-robotics-lab"
-          width="100%"
-          height="1000"
-          frameborder="0">
-        </iframe>
+              <div class="section-title text-center">
+                  <h2>Project Video Showcase</h2>
+                  <p>Watch our project presentation and demonstration posted by Addverb in LinkedIn.</p>
+              </div>
+
+              <div class="linkedin-video-container">
+
+                  <iframe
+                      src="https://www.linkedin.com/embed/feed/update/urn:li:ugcPost:7483467759708815360?collapsed=1"
+                      width="100%"
+                      height="600"
+                      frameborder="0"
+                      allowfullscreen
+                      title="LinkedIn Project Video">
+                  </iframe>
+
+              </div>
+
+          </div>
+
+      </section>
+
+      <style>
+
+      /* Center LinkedIn Video */
+      .linkedin-video-container {
+          width: 100%;
+          max-width: 650px;
+          height: 600px;
+          margin: 30px auto;
+          display: flex;
+          justify-content: center;
+          align-items: center;
+      }
+
+      /* Iframe Styling */
+      .linkedin-video-container iframe {
+          width: 100%;
+          height: 600px;
+          border: none;
+          display: block;
+          border-radius: 10px;
+          box-shadow: 0 8px 30px rgba(0,0,0,0.12);
+      }
+
+      /* Mobile Responsive */
+      @media (max-width: 768px) {
+          .linkedin-video-container {
+              max-width: 100%;
+              height: 600px;
+              padding: 0 10px;
+          }
+
+          .linkedin-video-container iframe {
+              height: 600px;
+          }
+      }
+
+      </style>
 
         <div class="card shadow-sm border-0">
           <div class="card-body text-center p-5">

@@ -26,6 +26,16 @@
   <!-- Template Main CSS File -->
   <link href="assets/css/style.css" rel="stylesheet">
 
+  <!-- PDF.js -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
+
+  <!-- Page Flip Library -->
+  <script src="https://cdn.jsdelivr.net/npm/page-flip@2.0.7/dist/js/page-flip.browser.min.js"></script>
+
+  <!-- Your Custom JS -->
+  <script src="assets/js/patent-book.js"></script>
+
+
   <!-- =======================================================
   * Template Name: Folio
   * Template URL: https://bootstrapmade.com/folio-bootstrap-portfolio-template/
@@ -405,10 +415,77 @@
       </div>
     </section>
 
+    <!-- ================= PATENT BOOK SHOWCASE ================= -->
+
+    <section id="patents">
+
+        <div class="container">
+
+            <div class="section-title text-center">
+                <h2>Design Patents</h2>
+                <p>Explore my patented designs and innovations</p>
+            </div>
+
+            <div class="patent-book-section">
+
+                <!-- BOOK FRAME -->
+                <div class="patent-book-frame">
+
+                    <div id="patentBook">
+
+                        <!-- PDF PAGES WILL BE LOADED HERE -->
+
+                    </div>
+
+                    <!-- LOADING -->
+                    <div id="patentLoading">
+                        <div class="patent-loader"></div>
+                        <p>Opening Patent Book...</p>
+                    </div>
+
+                </div>
 
 
+                <!-- NAVIGATION -->
+                <div class="patent-controls">
 
+                    <button id="prevPatent" aria-label="Previous spread">
+                        &#10094;
+                    </button>
 
+                    <div class="patent-info">
+
+                        <span id="patentPageNumber">
+                            Page 1
+                        </span>
+
+                        <button id="patentAutoPlay" aria-label="Pause automatic page turning">
+                            &#10074;&#10074;
+                        </button>
+
+                    </div>
+
+                    <button id="nextPatent" aria-label="Next spread">
+                        &#10095;
+                    </button>
+
+                </div>
+
+                <p class="patent-caption">
+                    Turn the pages to explore my design patents
+                </p>
+
+            </div>
+
+        </div>
+            
+        <script>
+
+          const PATENT_PDF = "assets/files/Patents.pdf";
+
+        </script>
+
+    </section>
 
     <!-- ======= Projects Section ======= -->
     <div id="journal" class="text-left paddsection">
@@ -449,6 +526,22 @@
             <div class="col-lg-4 col-md-6">
               <div class="journal-info">
 
+                <a href="amr.html"><img src="assets/img/Projects/AMR.png" class="img-responsive margin-top:45px" alt="img" style="width: 400px; height: 300px;" ></a>
+
+                <div class="journal-txt">
+
+                  <h4><a href="amr.html">Autonomous Mobile Robot.</a></h4>
+                  <p class="separator">Nav2 Stack Robot 
+                  </p>
+
+                </div>
+
+              </div>
+            </div>
+
+            <div class="col-lg-4 col-md-6">
+              <div class="journal-info">
+
                 <a href="propeller.html"><img src="assets/img/Projects/Propeller/Main.jpg" class="img-responsive margin-top:45px" alt="img" style="width: 400px; height: 300px;" ></a>
 
                 <div class="journal-txt">
@@ -477,23 +570,23 @@
 
               </div>
             </div>
-
+            
             <div class="col-lg-4 col-md-6">
               <div class="journal-info">
 
-                <a href="vishishtah.html"><img src="assets/img/Projects/Vishishtah.png" class="img-responsive margin-top:45px" alt="img" style="width: 400px; height: 300px;"></a>
+                <a href="vishishtah.html"><img src="assets/img//Projects/Vishishtah.png" class="img-responsive" alt="img"></a>
 
                 <div class="journal-txt">
 
-                  <h4><a href="vishishtah.html">VISHISHTAH</a></h4>
-                  <p class="separator">A Multi-funtional Robot with Autonomous capabilities
+                  <h4><a href="vishishtah.html">VINATA</a></h4>
+                  <p class="separator">A Low cost Greeting Robot
                   </p>
 
                 </div>
 
               </div>
             </div>
-            
+
             <div class="col-lg-4 col-md-6">
               <div class="journal-info">
 
@@ -509,6 +602,7 @@
 
               </div>
             </div>
+
             <div class="col-lg-4 col-md-6">
               <div class="journal-info">
 
@@ -1033,36 +1127,41 @@
             </div>
           </div>
         </div>
-
-        <div class="col-lg-4 col-md-6 portfolio-item filter-Publications">
-          <div class="portfolio-pad">
-            <div class="portfolio-info">
-              <h4>Mobility Meets Manipulation: A Mobile Manipulator from NAMTECH's New Addverb Robotics Lab </h4>
-              <h6>ADDVERB</h6>
-              <p>Blog</p>
-            </div>
-          </div>
-        </div>
         
         <div class="col-lg-4 col-md-6 portfolio-item filter-Publications">
           <div class="portfolio-pad">
             <div class="portfolio-info">
-              <h4>The Impact of Robots in Agriculture for Enhanced Precision in Farming</h4>
-              <h6>International Journal of Recent Engineering Science (IJRES)</h6>
-              <p>In-review</p>
+              <h4>Effect of Infill Pattern on Tensile Properties of PLA/ABS Based Hybrid Composites Reinforced with Natural Fibers</h4>
+              <h5>Springer Nature Link</h5>
+              <h6>Journal<a href="https://link.springer.com/article/10.1007/s11029-026-10381-3" class="details-link" title="More Details" target="_blank">
+                <i class="bx bx-link"></i>
+              </a></h6>
+              
             </div>
           </div>
         </div>
 
+        <div class="col-lg-4 col-md-6 portfolio-item filter-Publications">
+          <div class="portfolio-pad">
+            <div class="portfolio-info">
+              <h4>The Impact of Robots in Agriculture for Enhanced Precision in Farming</h4>
+              <h5>International Journal of Recent Engineering Science (IJRES)</h5>
+              <h6>Journal<a href="https://www.ijresonline.com/archives/ijres-v11i6p104" class="details-link" title="More Details" target="_blank">
+                <i class="bx bx-link"></i>
+              </a></h6>
+              
+            </div>
+          </div>
+        </div>
 
         <!-- Patents -->
 
         <div class="col-lg-4 col-md-6 portfolio-item filter-Patents">
           <div class="portfolio-pad">
             <div class="portfolio-info">
-              <h4>Autonomous Space Exploring Rover with onboard Manipulator (IRAVATH)</h4>
-              <h6>490026-001</h6>
-              <p>In-review</p>
+              <h4>Autonomous Precision Weed Detection and Removal Robot for Smart Farming</h4>
+              <h6>In-Review</h6>
+              
             </div>
           </div>
         </div>
@@ -1070,33 +1169,64 @@
         <div class="col-lg-4 col-md-6 portfolio-item filter-Patents">
           <div class="portfolio-pad">
             <div class="portfolio-info">
-              <h4>Autonomous House Cleaning Robot (Arvin)</h4>
-              <h6>489952-001</h6>
-              <p>In-review</p>
+              <h4>AUTONOMOUS HOUSE CLEANING ROBOT</h4>
+              <h6>489952-001<a href="https://search.ipindia.gov.in/DesignQRStatus/PDF_Viewer.aspx?AppNo=NDg5OTUyLTAwMQ==&CNo=MjUzMzU4" class="details-link" title="More Details" target="_blank">
+                <i class="bx bx-link"></i>
+              </a></h6>
+              
             </div>
           </div>
         </div>
+
+        <div class="col-lg-4 col-md-6 portfolio-item filter-Patents">
+          <div class="portfolio-pad">
+            <div class="portfolio-info">
+              <h4>VINATA- DESIGN OF AN AI-ENABLED HUMANOID MOBILE ROBOT HUMANOID MOBILE</h4>
+              <h6>506254-001<a href="https://search.ipindia.gov.in/DesignQRStatus/PDF_Viewer.aspx?AppNo=NTA2MjU0LTAwMQ==&CNo=MjUzMzQ0" class="details-link" title="More Details" target="_blank">
+                <i class="bx bx-link"></i>
+              </a></h6>
+              
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-4 col-md-6 portfolio-item filter-Patents">
+          <div class="portfolio-pad">
+            <div class="portfolio-info">
+              <h4>AI-ENABLED HUMANOID ROBOTIC ASSISTANT</h4>
+              <h6>506253-001<a href="https://search.ipindia.gov.in/DesignQRStatus/PDF_Viewer.aspx?AppNo=NTA2MjUzLTAwMQ==&CNo=MjUxMzUz" class="details-link" title="More Details" target="_blank">
+                <i class="bx bx-link"></i>
+              </a></h6>
+              
+            </div>
+          </div>
+        </div>
+
+
+        <div class="col-lg-4 col-md-6 portfolio-item filter-Patents">
+          <div class="portfolio-pad">
+            <div class="portfolio-info">
+              <h4>Autonomous Space Exploring Rover with onboard Manipulator (IRAVATH)</h4>
+              <h6>490026-001<a href="https://search.ipindia.gov.in/DesignQRStatus/PDF_Viewer.aspx?AppNo=NDkwMDI2LTAwMQ==&CNo=MjQ5MDkz" class="details-link" title="More Details" target="_blank">
+                <i class="bx bx-link"></i>
+              </a></h6>
+              
+            </div>
+          </div>
+        </div>
+
 
         <div class="col-lg-4 col-md-6 portfolio-item filter-Patents">
           <div class="portfolio-pad">
             <div class="portfolio-info">
               <h4>Autonomous Localization and Mapping Robot for Delivery Applications (AMR)</h4>
-              <h6>489955-001</h6>
-              <p>In-review</p>
+              <h6>489955-001<a href="https://search.ipindia.gov.in/DesignQRStatus/PDF_Viewer.aspx?AppNo=NDg5OTU1LTAwMQ==&CNo=MjM5MDE0" class="details-link" title="More Details" target="_blank">
+                <i class="bx bx-link"></i>
+              </a></h6>
+              
             </div>
           </div>
         </div>
-
-        <div class="col-lg-4 col-md-6 portfolio-item filter-Patents">
-          <div class="portfolio-pad">
-            <div class="portfolio-info">
-              <h4> Autonomous Precision Weed Detection and Removal Robot for Smart Farming</h4>
-              <h6>490033-001</h6>
-              <p>In-review</p>
-            </div>
-          </div>
-        </div>
-
 
 
         <!-- Internships -->
