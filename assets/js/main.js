@@ -338,4 +338,3 @@ document.querySelectorAll('.slideshow').forEach(slideshow => {
     slides[index].classList.add('active');
   }, 2500);
 });
-
